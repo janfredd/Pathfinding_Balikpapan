@@ -1,0 +1,34 @@
+[
+  {
+    "id": "S1_normal",
+    "description": "Rute normal tanpa hambatan",
+    "origin": [-1.2379, 116.8529],
+    "destination": [-1.2650, 116.8310],
+    "use_obstacles": false,
+    "vehicle_profile": "default"
+  },
+  {
+    "id": "S2_congestion",
+    "description": "Simulasi macet di arteri utama",
+    "origin": [-1.2379, 116.8529],
+    "destination": [-1.2650, 116.8310],
+    "use_obstacles": true,
+    "vehicle_profile": "default"
+  },
+  {
+    "id": "S3_large_vehicle",
+    "description": "Kendaraan sangat besar, penalti jalan sempit naik",
+    "origin": [-1.2379, 116.8529],
+    "destination": [-1.2650, 116.8310],
+    "use_obstacles": true,
+    "vehicle_profile": "oversize"
+  },
+  {
+    "id": "S4_metrics",
+    "description": "Perbandingan metrik A*, Dijkstra, Greedy pada rute sama",
+    "origin": [-1.2379, 116.8529],
+    "destination": [-1.2650, 116.8310],
+    "use_obstacles": true,
+    "vehicle_profile": "default"
+  }
+]

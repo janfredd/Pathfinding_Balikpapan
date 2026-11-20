@@ -1,0 +1,16 @@
+{
+  "default": {
+    "max_height_m": 4.0,
+    "max_weight_ton": 20.0,
+    "max_width_m": 2.5,
+    "penalty_narrow": 5.0,
+    "penalty_congestion": 10.0
+  },
+  "oversize": {
+    "max_height_m": 4.5,
+    "max_weight_ton": 40.0,
+    "max_width_m": 3.0,
+    "penalty_narrow": 10.0,
+    "penalty_congestion": 15.0
+  }
+}

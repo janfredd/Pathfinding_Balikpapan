@@ -1,0 +1,17 @@
+# Folder virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Folder cache Streamlit & OSMnx
+cache/
+.streamlit/
+
+# File environment
+.env
+
+# (Opsional) Jika file graphml terlalu besar untuk github (di atas 100MB), hapus tanda pagar di bawah
+# data/balikpapan_drive.graphml
+
+# File hasil generate visualisasi HTML
+results/*.html

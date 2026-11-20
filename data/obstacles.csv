@@ -1,0 +1,5 @@
+id,lat,lon,type,severity,radius_m,road_name,source,assumption
+1,-1.2379,116.8529,flood,10,300,Jl. MT Haryono,Literatur rawan banjir Balikpapan Tengah,Titik simulasi ruas arteri rawan genangan
+2,-1.2650,116.8310,flood,8,250,Jl. A. Yani,Literatur rawan banjir Balikpapan Selatan,Titik simulasi ruas padat
+3,-1.2200,116.8600,congestion,7,200,Jl. Soekarno-Hatta,Arteri utama,Asumsi skenario V/C tinggi
+4,-1.2500,116.8400,congestion,9,200,Jl. Sultan Hasanuddin,Arteri utama,Asumsi skenario V/C tinggi
