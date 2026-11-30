@@ -3,6 +3,15 @@ venv/
 __pycache__/
 *.pyc
 
+# Cache Python
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Editor
+.vscode/
+.idea/
+
 # Folder cache Streamlit & OSMnx
 cache/
 .streamlit/
